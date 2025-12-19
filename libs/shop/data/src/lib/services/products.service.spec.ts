@@ -7,7 +7,7 @@ import { Product, ApiResponse, PaginatedResponse, ProductFilter } from '@org/mod
 describe('ProductsService', () => {
   let service: ProductsService;
   let httpMock: HttpTestingController;
-  const apiUrl = 'http://localhost:3333/api';
+  const apiUrl = 'http://localhost:3335/api';
 
   beforeEach(() => {
     TestBed.configureTestingModule({
@@ -102,7 +102,7 @@ describe('ProductsService', () => {
       const errorResponse: ApiResponse<PaginatedResponse<Product>> = {
         success: false,
         error: 'Server error',
-        data: undefined as unknown
+        data: undefined as any
       };
 
       // Silence console.error for this test

@@ -3,7 +3,7 @@ import { ProductsService } from '@org/api/products';
 import { ApiResponse, Product, ProductFilter, PaginatedResponse } from '@org/models';
 
 const host = process.env.HOST ?? 'localhost';
-const port = process.env.PORT ? Number(process.env.PORT) : 3333;
+const port = process.env.PORT ? Number(process.env.PORT) : 3335;
 
 const app = express();
 const productsService = new ProductsService();
